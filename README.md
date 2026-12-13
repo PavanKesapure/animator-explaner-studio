@@ -13,15 +13,19 @@
 
 Ye setup ek real YouTube workflow se nikla hai: trending topic research → Hinglish script with emotion tags → cinematic voiceover → character-rig animation with lip-sync → music/SFX → 1080p master → one-word thumbnail + upload pack. Sab kuch code se banta hai, isliye ek AI agent (ya aap khud) poori video end-to-end bana sakta hai.
 
-## Demo
+## Demo — Studio v3
+
+![Animated demo preview](assets/demo-preview.svg)
+
+15-second demo rendered with Rig v3: beat changes every 2.5s, effects, parallax backgrounds. Run `examples/example_scene.py` to render your own.
 
 ![Demo scenes](assets/demo-scenes.svg)
 
-![Character rig](assets/characters.svg)
+![Character rig v3](assets/characters.svg)
 
-One-word thumbnail formula:
+Thumbnail v2 — 3 A/B variants, one-word formula, mobile-checked:
 
-![Thumbnail example](assets/thumbnail-example.svg)
+![Thumbnail examples](assets/thumbnail-example.svg)
 
 ## What you can make
 
