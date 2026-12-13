@@ -110,3 +110,11 @@ MIT for the code in this repository. Third-party tools and assets keep their own
 ---
 
 Made with a CPU, open-source tools, and a lot of Hinglish. Agar aap bhi aisi videos banate ho, star kar do ⭐ aur apni pehli video ka link issue mein share karo!
+
+## Studio v3 update
+Rig v3 characters (9 cast incl. sentry/void, ~5-head proportions, IK limbs,
+fingered hands, cel shading + rim light), `studio/fx.py` particle effects,
+`studio/backgrounds.py` 12 layered scene templates with mood palettes +
+color script, beat scheduler (visual change every ~2.75s), lip-sync cue
+helper with lead frames, and `studio/scripts/thumbnail.py` one-word
+thumbnail generator with 3 A/B variants + mobile QA previews.

@@ -53,3 +53,14 @@ pinned comment question, 8–12 hashtags. See templates/upload_pack_template.md.
 ## 9. QA (never skip)
 ffprobe duration/resolution; contact sheet at 12+ timestamps and actually look;
 check overlaps, mouth sync at start/middle/end, loudness −14 LUFS, no clipping.
+
+## Studio v3 notes
+- Use `beat_schedule(duration)` from rig.py: sub-beat every ~2.75s rotating
+  gesture/prop/camera/effect/reaction/label — never let a scene sit static 8s+.
+- Backgrounds: `backgrounds.scene(name,size,t)` 12 templates, 5 planes,
+  atmospheric perspective; assign chapter palettes with `color_script([...])`.
+- Effects: `fx.embers/fire/rain/snow/smoke/sparks/shockwave/speed_lines/aura`
+  deterministic by time, capped for CPU.
+- Lip-sync: `cue_at(rhubarb_cues, t, lead_frames=2)`; jaw drop is automatic
+  by mouth shape. Close-ups must use cues.
+- Thumbnail: `studio/scripts/thumbnail.py --variants` (3 A/B + 320px QA).
