@@ -41,7 +41,9 @@ def draw_mouth(d, cx, cy, s, shape='X', expr='neutral', dark=(90, 40, 40)):
     if expr == 'sad': cy += s * 0.04
     if h < s * 0.05:
         bend = s * (0.05 if expr == 'happy' else -0.05 if expr in ('sad', 'angry') else 0.0)
-        d.arc([cx-w/2, cy-h-bend, cx+w/2, cy+h+bend+ (s*0.08 if bend>=0 else 0)],
+        y0, y1 = cy-h-bend, cy+h+bend+(s*0.08 if bend >= 0 else 0)
+        if y1 <= y0: y1 = y0 + s*0.06
+        d.arc([cx-w/2, y0, cx+w/2, y1],
               0 if bend >= 0 else 180, 180 if bend >= 0 else 360, fill=dark, width=max(2, int(s*0.035)))
     else:
         d.ellipse([cx-w/2, cy-h/2, cx+w/2, cy+h/2], fill=dark)

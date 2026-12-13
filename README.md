@@ -1,3 +1,7 @@
+<p align="center"><img src="assets/banner.svg" alt="Animated Explainer Studio banner" width="100%"></p>
+
+<p align="center"><img src="assets/logo.svg" alt="Animated Explainer Studio logo" width="180"></p>
+
 # Animated Explainer Studio
 
 **Make long-form flat 2D animated explainer videos — Hinglish or English — with a complete open-source pipeline. No GPU required.**
@@ -8,6 +12,16 @@
 ![Output](https://img.shields.io/badge/output-1920x1080%20MP4-red)
 
 Ye setup ek real YouTube workflow se nikla hai: trending topic research → Hinglish script with emotion tags → cinematic voiceover → character-rig animation with lip-sync → music/SFX → 1080p master → one-word thumbnail + upload pack. Sab kuch code se banta hai, isliye ek AI agent (ya aap khud) poori video end-to-end bana sakta hai.
+
+## Demo
+
+![Demo scenes](assets/demo-scenes.svg)
+
+![Character rig](assets/characters.svg)
+
+One-word thumbnail formula:
+
+![Thumbnail example](assets/thumbnail-example.svg)
 
 ## What you can make
 
