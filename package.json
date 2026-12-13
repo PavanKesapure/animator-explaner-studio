@@ -1,0 +1,30 @@
+{
+  "name": "animated-explainer-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Motion-graphics stack for animated explainer videos (Revideo, GSAP, Three.js, PixiJS, HyperFrames)",
+  "scripts": {
+    "render:test": "cd revideo && npx -y tsx src/render.ts"
+  },
+  "dependencies": {
+    "@revideo/2d": "0.11.0",
+    "@revideo/core": "0.11.0",
+    "@revideo/renderer": "0.11.0",
+    "@revideo/ui": "0.11.0",
+    "@revideo/vite-plugin": "0.11.0",
+    "@rive-app/canvas": "latest",
+    "animejs": "latest",
+    "flubber": "latest",
+    "gsap": "latest",
+    "hyperframes": "latest",
+    "lottie-web": "latest",
+    "matter-js": "latest",
+    "pixi.js": "latest",
+    "roughjs": "latest",
+    "three": "latest"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "vite": "latest"
+  }
+}

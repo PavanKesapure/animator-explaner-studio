@@ -1,0 +1,13 @@
+pillow>=9.2,<12
+cairosvg
+opencv-python-headless
+moviepy
+pydub
+lottie
+piper-tts
+pysubs2
+scenedetect
+pedalboard
+pyloudnorm
+soundfile
+rembg

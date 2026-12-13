@@ -1,0 +1,5 @@
+[
+  {"lines": [1, 4],   "bg": "city_fire", "chars": [["hero", "angry", "point"]], "label": "VICE CITY", "camera": "push_in"},
+  {"lines": [5, 9],   "bg": "prison",    "chars": [["woman", "sad", "stand"]],  "label": null,        "camera": "static"},
+  {"lines": [10, 14], "bg": "sunset",    "chars": [["hero", "neutral", "walk"], ["woman", "happy", "stand"]], "label": "13 SAAL", "camera": "pan"}
+]
